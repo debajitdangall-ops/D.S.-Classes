@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D.S Classes | Learn Today, Lead Tomorrow</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+color:#222;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#0d47a1;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#fff;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD54F;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(13,71,161,.75),rgba(13,71,161,.75)),
+url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content{
+max-width:800px;
+animation:fadeUp 1s ease;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+margin:10px;
+background:#FFD54F;
+color:#000;
+font-weight:600;
+border-radius:40px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+background:white;
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:40px;
+color:#0d47a1;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-top:15px;
+color:#0d47a1;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feature{
+background:#0d47a1;
+color:white;
+padding:25px;
+border-radius:15px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.about h2{
+color:#0d47a1;
+margin-bottom:15px;
+}
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.contact{
+text-align:center;
+background:#0d47a1;
+color:white;
+border-radius:20px;
+padding:60px 20px;
+}
+
+.contact a{
+display:inline-block;
+margin-top:20px;
+background:#25D366;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+}
+
+footer{
+background:#082b63;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">D.S Classes</div>
+
+<nav>
+
+<a href="#subjects">Subjects</a>
+
+<a href="#about">About</a>
+
+<a href="#reviews">Reviews</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>D.S Classes</h1>
+
+<p>Learn Today, Lead Tomorrow</p>
+
+<p>Admissions Open for Classes 6–10</p>
+
+<a href="#contact" class="btn">Enroll Now</a>
+
+<a href="#contact" class="btn">WhatsApp Us</a>
+
+</div>
+
+</section>
+
+<section id="subjects">
+
+<h2 class="title">Our Subjects</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📘 Mathematics</h3>
+</div>
+
+<div class="card">
+<h3>🔬 Science</h3>
+</div>
+
+<div class="card">
+<h3>🇬🇧 English</h3>
+</div>
+
+<div class="card">
+<h3>🇮🇳 Hindi</h3>
+</div>
+
+<div class="card">
+<h3>📝 Assamese</h3>
+</div>
+
+<div class="card">
+<h3>🌿 EVS & GK</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Why Choose Us?</h2>
+
+<div class="features">
+
+<div class="feature">👨‍🏫 Experienced Teacher</div>
+
+<div class="feature">📚 Small Batch Size</div>
+
+<div class="feature">📝 Weekly Tests</div>
+
+<div class="feature">🎯 Individual Attention</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80">
+
+<div>
+
+<h2>About D.S Classes</h2>
+
+<p>
+
+At D.S Classes, we focus on concept-based learning, regular assessments, and personal guidance to help every student achieve academic success.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2 class="title">Student Reviews</h2>
+
+<div class="testimonials">
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Excellent teaching with regular tests. My marks improved significantly."
+
+</p>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Best tuition classes with friendly teaching and individual attention."
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact">
+
+<h2>Admissions Open</h2>
+
+<p>Contact us today to reserve your seat.</p>
+
+<a href="https://wa.me/911234567890">Chat on WhatsApp</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 D.S Classes • All Rights Reserved
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/911234567890">💬</a>
+
+<script>
+
+const cards=document.querySelectorAll('.card,.feature,.review');
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity=1;
+
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+cards.forEach(card=>{
+
+card.style.opacity=0;
+
+card.style.transform="translateY(40px)";
+
+card.style.transition="1s";
+
+observer.observe(card);
+
+});
+
+</script>
+
+</body>
+</html>
